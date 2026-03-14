@@ -1,8 +1,8 @@
 from fastapi import FastAPI
 from pydantic import BaseModel
-from models import UserID
-from models import UserAge
-from models import Feedback
+from app.models import UserID
+from app.models import UserAge
+from app.models import Feedback
 
 app = FastAPI()
 
