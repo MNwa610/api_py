@@ -6,7 +6,6 @@
   <component name="ChangeListManager">
     <list default="true" id="f95fdd3d-9ee9-4447-a26b-2216fe27504c" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/app/app.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/app.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/users_app.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/users_app.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />

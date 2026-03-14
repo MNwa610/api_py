@@ -18,7 +18,7 @@ class Numbers(BaseModel):
 async def calculate(nums: Numbers):
     return {"result": nums.num1 + nums.num2}
 
-user_instance = UserID(name="Музраев Санджи", id=1)
+user_instance = UserID(name="Цепляев Михаил", id=1)
 
 @app.get("/users")
 async def get_user():
